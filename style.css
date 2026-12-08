@@ -38,9 +38,11 @@ main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 6vw}
   padding:6px 16px;border-radius:999px;transform:rotate(-2.5deg);margin-bottom:26px;
   box-shadow:6px 6px 0 var(--pink);
 }
-h1{font-size:clamp(52px,11vw,140px);line-height:.94;font-weight:900;letter-spacing:-.03em}
+h1{font-size:clamp(52px,11vw,140px);line-height:1.02;font-weight:900;letter-spacing:-.03em}
+h1 .l1{display:block}
+h1 .l1, .hl{transform-origin:left center}
 .hl{
-  display:inline-block;background:var(--yellow);padding:0 18px;border-radius:26px;
+  display:inline-block;margin-top:6px;background:var(--yellow);padding:0 18px;border-radius:26px;
   border:6px solid var(--ink);transform:rotate(-1.5deg);
   box-shadow:12px 12px 0 var(--purple);
 }
@@ -130,3 +132,30 @@ canvas{
   .counter-num{font-size:56px}
   .lab-card{padding:22px;border-radius:26px}
 }
+
+/* ===== 修订块 v2：h1 行距 / 进度条 / 历史 / 快捷键 ===== */
+.kbd-hint{ margin-top:16px; font-size:13px; font-weight:700; color:#5B5170 }
+.kbd-hint kbd{
+  font-family:inherit; font-size:12px; font-weight:900; color:#fff; background:var(--ink);
+  border-radius:7px; padding:1px 8px; margin:0 2px;
+}
+.meter span{
+  background:linear-gradient(90deg,var(--purple),var(--pink),var(--yellow)) !important;
+  display:block; height:100%; border-radius:999px;
+  transition:width 1.2s cubic-bezier(.2,.9,.2,1);
+}
+.hist-wrap{ margin-top:24px; border-top:3px dashed var(--ink); padding-top:18px }
+.hist-head{ display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap }
+.hist-head h3{ font-size:16px; font-weight:900 }
+.switch{ display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:800; cursor:pointer }
+.switch input{ width:16px; height:16px; accent-color:var(--purple); cursor:pointer }
+.hist{ list-style:none; margin-top:14px; display:flex; flex-direction:column; gap:8px }
+.hist li{
+  display:flex; align-items:center; gap:12px; font-size:13px; font-weight:700;
+  background:var(--paper); border:2.5px solid var(--ink); border-radius:14px; padding:7px 14px;
+}
+.hist li.empty{ border-style:dashed; font-weight:600; color:#6B6182 }
+.hist .h-idx{ font-weight:900; color:var(--purple); min-width:2.2em }
+.hist .h-bar{ flex:1; height:8px; border-radius:999px; background:#EDE6FF; overflow:hidden }
+.hist .h-bar i{ display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--pink),var(--purple)) }
+.hist .h-hz{ font-variant-numeric:tabular-nums; color:#5B5170 }

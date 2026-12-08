@@ -25,9 +25,10 @@
 <main id="top">
   <section class="hero">
     <p class="sticker">⚠ 抽象含量过高</p>
-    <h1 class="wobble">怪叫<br /><span class="hl">实验室</span></h1>
+    <h1 class="wobble"><span class="l1">怪叫</span><span class="hl">实验室</span></h1>
     <p class="lede">我是 ZH。白天写代码，晚上在寝室发出无法归类的声音。这个页面没什么用，但点着挺爽。</p>
     <a class="big-btn" href="#lab" id="jumpBtn">进来怪叫一声 <span class="arrow">→</span></a>
+    <p class="kbd-hint">或者直接按 <kbd>空格</kbd> —— 声卡会叫，别外放。</p>
     <ul class="ticker">
       <li>天津</li><li>软件技术</li><li>爱打游戏</li><li>爱吃东西</li><li>抽象</li><li>寝室怪叫</li>
     </ul>
@@ -41,14 +42,21 @@
         <p class="counter-num" id="count">0</p>
         <p class="counter-unit">声</p>
       </div>
-      <button class="scream" id="screamBtn">啊——</button>
+      <button class="scream" id="screamBtn" aria-label="怪叫一声">啊——</button>
       <canvas id="wave" width="900" height="220"></canvas>
-      <p class="lab-hint">点按钮会记录一声，并画出一段随机波形。纯前端，不上传任何东西。</p>
+      <p class="lab-hint">点按钮会记录一声、画一段随机波形，并用 Web Audio 现场合成音效（没有音频文件，全是算出来的）。</p>
+      <div class="hist-wrap">
+        <div class="hist-head">
+          <h3>最近 5 声</h3>
+          <label class="switch"><input type="checkbox" id="soundChk" checked /><span>开启音效</span></label>
+        </div>
+        <ul class="hist" id="hist"><li class="empty">还没有记录。按空格试试。</li></ul>
+      </div>
     </div>
     <div class="lab-card small">
       <h3>今日抽象指数</h3>
-      <div class="meter"><span id="meterFill"></span></div>
-      <p class="lab-hint" id="meterText">正在计算……</p>
+      <div class="meter"><span id="meterFill" style="width:76%"></span></div>
+      <p class="lab-hint" id="meterText">今日抽象指数 76% · 非常抽象</p>
     </div>
   </section>
 
