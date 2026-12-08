@@ -157,3 +157,23 @@
 
   renderHist();
 })();
+
+/* nav scroll highlight */
+(function(){
+  var navSel = '.nav nav a';
+  var links = [].slice.call(document.querySelectorAll(navSel));
+  if (!links.length) return;
+  var map = {};
+  links.forEach(function(a){ var id = a.getAttribute('href').slice(1); var el = document.getElementById(id); if (el) map[id] = { el: el, a: a }; });
+  function sync(){
+    var y = window.scrollY + window.innerHeight * 0.3, cur = null;
+    Object.keys(map).forEach(function(id){ if (map[id].el.offsetTop <= y) cur = id; });
+    var keys = Object.keys(map);
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = keys[keys.length - 1];
+    if (!cur) cur = keys.length ? keys[0] : null;
+    links.forEach(function(a){ a.classList.toggle('on', a === (cur && map[cur].a)); });
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync, { passive: true });
+  sync();
+})();

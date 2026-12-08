@@ -159,3 +159,12 @@ canvas{
 .hist .h-bar{ flex:1; height:8px; border-radius:999px; background:#EDE6FF; overflow:hidden }
 .hist .h-bar i{ display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--pink),var(--purple)) }
 .hist .h-hz{ font-variant-numeric:tabular-nums; color:#5B5170 }
+
+/* ===== nav scroll highlight ===== */
+.nav nav a{ position:relative; transition:color .2s, background .2s }
+.nav nav a.on{ background:var(--yellow) }
+
+@media(max-width:520px){ .blob{ filter:blur(38px) } }
+
+/* ===== 键盘可达性：焦点可见 ===== */
+a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-visible{ outline:4px solid #7C3AED; outline-offset:3px; border-radius:8px }
