@@ -12,3 +12,7 @@ HTML + CSS + 原生 JavaScript。Canvas 2D 绘制三层正弦叠加波形，Inte
 
 ## 预览
 https://lxh113377.github.io/zh-scream-lab/
+
+## 作者
+
+<img src="avatar.png" width="160" alt="author avatar">
