@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ZH · 怪叫实验室</title>
+<meta name="description" content="ZH 的抽象主页：怪叫实验室、弹跳方块和一堆没用的东西。" />
+<link rel="icon" href="avatar.svg" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="blob b1" aria-hidden="true"></div>
+<div class="blob b2" aria-hidden="true"></div>
+<div class="blob b3" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="mark" href="#top"><img src="avatar.svg" alt="ZH 头像" /><span>ZH</span></a>
+  <nav>
+    <a href="#lab">实验室</a>
+    <a href="#me">我是谁</a>
+    <a href="#links">找上门</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="sticker">⚠ 抽象含量过高</p>
+    <h1 class="wobble">怪叫<br /><span class="hl">实验室</span></h1>
+    <p class="lede">我是 ZH。白天写代码，晚上在寝室发出无法归类的声音。这个页面没什么用，但点着挺爽。</p>
+    <a class="big-btn" href="#lab" id="jumpBtn">进来怪叫一声 <span class="arrow">→</span></a>
+    <ul class="ticker">
+      <li>天津</li><li>软件技术</li><li>爱打游戏</li><li>爱吃东西</li><li>抽象</li><li>寝室怪叫</li>
+    </ul>
+  </section>
+
+  <section id="lab" class="lab">
+    <h2><span>01</span> 实验室</h2>
+    <div class="lab-card">
+      <div class="counter">
+        <p class="counter-label">今晚已经怪叫</p>
+        <p class="counter-num" id="count">0</p>
+        <p class="counter-unit">声</p>
+      </div>
+      <button class="scream" id="screamBtn">啊——</button>
+      <canvas id="wave" width="900" height="220"></canvas>
+      <p class="lab-hint">点按钮会记录一声，并画出一段随机波形。纯前端，不上传任何东西。</p>
+    </div>
+    <div class="lab-card small">
+      <h3>今日抽象指数</h3>
+      <div class="meter"><span id="meterFill"></span></div>
+      <p class="lab-hint" id="meterText">正在计算……</p>
+    </div>
+  </section>
+
+  <section id="me" class="me">
+    <h2><span>02</span> 我是谁</h2>
+    <div class="me-grid">
+      <div class="tilt-card">
+        <h3>正经版</h3>
+        <p>2025 级软件技术专业在读，天津人。喜欢把时间花在游戏里搭一些没用的东西，也喜欢在食堂研究哪家窗口性价比最高。</p>
+      </div>
+      <div class="tilt-card alt">
+        <h3>不正经版</h3>
+        <p>寝室怪叫锦标赛（自封）冠军。会因为在床上翻身的音效不对而重开游戏。抽象水平按宿舍楼排名大概前三。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="links" class="links">
+    <h2><span>03</span> 找上门</h2>
+    <div class="link-row">
+      <a href="https://github.com/lxh113377" target="_blank" rel="noreferrer" class="pill">GitHub</a>
+      <a href="mailto:3753318894@qq.com" class="pill alt">邮箱</a>
+      <a href="#top" class="pill alt2">回到楼上</a>
+    </div>
+    <p class="foot">© 2025 ZH · 本站为课程作业作品 · 怪叫请勿深夜外放</p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
